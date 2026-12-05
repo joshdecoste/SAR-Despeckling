@@ -10,7 +10,7 @@ Indiana_SAR_SICD.nitf
 2023-11-19-16-12-16_UMBRA-05_SICD.nitf
 
 Additionally, the National Geospatial-Intelligence Agency's “MATLAB SAR Toolbox” is required in order to use the .sicd files.
-https://github.com/ngageoint/MATLAB SAR
+https://github.com/ngageoint/MATLAB_SAR
 
 The code fully implements Batts and Rigling's hybrid-MVM estimate, but currently the AS estimate used for its phase component is commented out. This is because only the PSD estimate is required for the provided experiements.
 
