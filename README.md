@@ -1,5 +1,5 @@
 # SAR-Despeckling
-This is a re-implementation of the hybrid-MVM algorithm proposed in Alex Batts and Brian Rigling's paper, "Joint Power/Amplitude Spectral Estimation for SAR Image Stabilization".
+This is a re-implementation of the hybrid-MVM algorithm proposed in Alex Batts and Brian Rigling's paper, "Joint Power/Amplitude Spectral Estimation for SAR Image Stabilization". This was the result of my final project for the class ECE 6240 Digital Image Processing taught by Dr. Jia Li at Oakland University.
 
 In order to run the experiments in the code, the .sicd files need to be obtained from Umbra's Synthetic Aperture Radar (SAR) Open Data.
 https://registry.opendata.aws/umbra-open-data
